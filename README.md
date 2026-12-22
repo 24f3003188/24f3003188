@@ -1,4 +1,4 @@
-<img width="1200" height="400" alt="d33639a83730a644e874fcd9e82925c3" src="<img width="3456" height="1152" alt="Gemini_Generated_Image_29dedfb178ff24b4-clean" src="https://github.com/user-attachments/assets/a0a609fb-290c-4a9c-a3b1-b450a2c1322d" />
+<img width="1200" height="400" alt="d33639a83730a644e874fcd9e82925c3" src="https://github.com/user-attachments/assets/a0a609fb-290c-4a9c-a3b1-b450a2c1322d" />
 " />
 
 # Hi there, I'm Atharv - aka dunegon_master <img width="30px" height="30" src="https://github.com/SatYu26/SatYu26/raw/master/Assets/Hi.gif" />
