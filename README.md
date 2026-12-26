@@ -6,7 +6,7 @@
 ## I'm a Data Scientist & AI Developer
 - 🎓 B.S. Data Science and Applications @ Indian Institute of Technology Madras (CGPA: 8.16)
 - 🌱 Currently building cool things.....
-- 🏆 Winner - National Handloom Hackathon, Adobe AI-thon, Adobe Student Experience Program
+- 🏆 Winner - Innodata AI Hackathon 2026, National Handloom Hackathon, Adobe AI-thon, Adobe Student Experience Program
 - 📫 What is the best way to contact me? [LinkedIn](https://www.linkedin.com/in/atharv-sanjeev-kumar)
 - 🌐 Portfolio: [Visit](https://atharvsk.vercel.app)
 - 😄 Pronouns: He/Him
@@ -74,6 +74,7 @@
 
 ### 🏆 Achievements
 ```text
+🥇 Winner            - Innodata AI Hackathon                           2026
 🥇 Winner            - National Handloom Hackathon                     2026
 🥇 Winner            - Adobe AI-thon                                   2024
 🥇 1st Prize         - Adobe Student Experience Program                2024
